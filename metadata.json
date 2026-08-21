@@ -1,0 +1,6 @@
+{
+  "name": "Rakhi Luxury Privilege Pass",
+  "description": "Hermès-inspired luxury lead capture form for Rakhi sale discount up to 30% off gifts and hampers with instant VIP voucher access.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
